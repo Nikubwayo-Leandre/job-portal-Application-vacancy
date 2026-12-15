@@ -1,2 +1,11 @@
-[tool.vercel]
-entrypoint = "core.wsgi:application"
+[project]
+name = "job-portal-backend"
+version = "0.1.0"
+dependencies = [
+    "Django>=6.0",
+    "djangorestframework",
+    "dj-database-url",
+    "psycopg2-binary",
+    "python-dotenv",
+    "gunicorn",
+]
