@@ -1,0 +1,14 @@
+{
+  "services": {
+    "frontend": {
+      "root": "job-portal-frontend/"
+    },
+    "backend": {
+      "root": "job-portal-backend/"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": { "service": "backend" } },
+    { "source": "/(.*)", "destination": { "service": "frontend" } }
+  ]
+}
