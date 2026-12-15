@@ -4,7 +4,8 @@
       "root": "job-portal-frontend/"
     },
     "backend": {
-      "root": "job-portal-backend/"
+      "root": "job-portal-backend/",
+      "entrypoint": "core.wsgi:application"
     }
   },
   "rewrites": [
