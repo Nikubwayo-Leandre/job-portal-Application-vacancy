@@ -1,12 +1,15 @@
 {
-  "experimentalServices": {
+  "services": {
     "frontend": {
-      "entrypoint": "job-portal-frontend",
-      "routePrefix": "/"
+      "root": "job-portal-frontend/"
     },
     "backend": {
-      "entrypoint": "job-portal-backend/core/wsgi.py",
-      "routePrefix": "/api"
+      "root": "job-portal-backend/",
+      "entrypoint": "core.wsgi:application"
     }
-  }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": { "service": "backend" } },
+    { "source": "/(.*)", "destination": { "service": "frontend" } }
+  ]
 }
